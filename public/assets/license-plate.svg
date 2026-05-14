@@ -1,0 +1,10 @@
+<svg width="300" height="137" viewBox="0 0 300 137" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="137" rx="10" fill="white"/>
+  <rect x="6" y="6" width="288" height="125" rx="8" fill="#F8FBFF" stroke="#D9E6F8" stroke-width="2"/>
+  <rect x="65" y="12" width="36" height="8" rx="4" fill="#D9DDE3"/>
+  <rect x="199" y="12" width="36" height="8" rx="4" fill="#D9DDE3"/>
+  <text x="108" y="54" fill="#343434" font-family="MiSans, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="29">广州</text>
+  <text x="23" y="111" fill="#2F3337" font-family="MiSans, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="12">A36985</text>
+  <clipPath id="qrClip"><rect x="261" y="28" width="23" height="23" rx="2"/></clipPath>
+  <image x="261" y="28" width="23" height="23" href="query-plate-qr.png" clip-path="url(#qrClip)" preserveAspectRatio="xMidYMid slice"/>
+</svg>
